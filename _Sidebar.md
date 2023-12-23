@@ -1,4 +1,8 @@
-Usage
+# Navigation
+## Basic usage
+- [[Basic usage]]
+
+## Advanced
 * [[Publishing results]]
 * [[Controlling comparison]]
 * [[Adding context]]
