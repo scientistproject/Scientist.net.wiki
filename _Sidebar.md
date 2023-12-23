@@ -15,3 +15,10 @@
 * [[Handling errors]]
 * [[Designing an experiment]]
 * [[Finishing an experiment]]
+
+## Breaking the rules
+Sometimes scientists just gotta do weird stuff. We understand.
+
+- [[Ignoring results]]
+- [[Multiple candidates]]
+
