@@ -1,4 +1,3 @@
-# Navigation
 ## Basic usage
 - [[Basic usage]]
 
